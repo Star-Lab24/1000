@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>❤️ 1000 Motivos</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Dancing+Script:wght@700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ==========================================================
+         BACKGROUND
+    =========================================================== -->
+
+    <div class="background">
+
+        <div class="aurora"></div>
+
+        <div class="particles"></div>
+
+    </div>
+
+    <!-- ==========================================================
+         CONTAINER
+    =========================================================== -->
+
+    <main class="container">
+
+        <!-- ======================================================
+             HERO
+        ======================================================= -->
+
+        <section class="hero glass">
+
+            <span class="badge">
+
+                ❤️ Feito Especialmente Para Você ❤️
+
+            </span>
+
+            <h1>
+
+                1000 Motivos
+                <br>
+                Para Amar Você
+
+            </h1>
+
+            <p class="subtitle">
+
+                Algumas pessoas passam a vida inteira procurando
+                alguém especial.
+
+                Eu tive a sorte de encontrar você.
+
+            </p>
+
+        </section>
+
+        <!-- ======================================================
+             INTRODUÇÃO
+        ======================================================= -->
+
+        <section class="intro glass">
+
+            <div class="intro-icon">
+
+                ❤️
+
+            </div>
+
+            <h2>
+
+                Um motivo por vez...
+
+            </h2>
+
+            <p>
+
+                Existem milhares de pequenos detalhes que fazem
+                eu amar você.
+
+                Alguns são grandes momentos.
+
+                Outros são coisas tão simples que talvez você
+                nem perceba.
+
+            </p>
+
+            <p>
+
+                Cada clique revela um desses motivos.
+
+                Alguns vão fazer você sorrir.
+
+                Outros vão trazer lembranças.
+
+                E todos eles existem porque você tornou a minha
+                vida muito melhor.
+
+            </p>
+
+        </section>
+
+                <!-- ======================================================
+             MOTIVO
+        ======================================================= -->
+
+        <section class="reason-section">
+
+            <div class="reason-card glass">
+
+                <div class="reason-header">
+
+                    <span class="reason-label">
+
+                        ❤️ Motivo
+
+                    </span>
+
+                    <span
+                        class="reason-number"
+                        id="reasonNumber">
+
+                        #001
+
+                    </span>
+
+                </div>
+
+                <div class="heart-decoration">
+
+                    ❤️
+
+                </div>
+
+                <p
+                    id="reasonText"
+                    class="reason-text">
+
+                    Clique no botão abaixo e descubra o
+                    primeiro de muitos motivos pelos quais
+                    eu amo você.
+
+                </p>
+
+                <div class="reason-footer">
+
+                    <span>
+
+                        Com todo o meu amor...
+
+                    </span>
+
+                    <strong>
+
+                        James ❤️
+
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ======================================================
+             BOTÕES
+        ======================================================= -->
+
+        <section class="controls">
+
+            <button
+                id="previousReason"
+                class="secondary">
+
+                ⬅ Motivo anterior
+
+            </button>
+
+            <button
+                id="randomReason"
+                class="primary">
+
+                ❤️ Outro motivo
+
+            </button>
+
+            <button
+                id="nextReason"
+                class="secondary">
+
+                Próximo motivo ➜
+
+            </button>
+
+        </section>
+
+        <!-- ======================================================
+             PROGRESSO
+        ======================================================= -->
+
+        <section class="progress-card glass">
+
+            <div class="progress-header">
+
+                <h3>
+
+                    📖 Descobertas
+
+                </h3>
+
+                <span id="progressText">
+
+                    0 de 1000 motivos
+
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div
+                    class="progress-fill"
+                    id="progressFill">
+
+                </div>
+
+            </div>
+
+            <p>
+
+                Cada motivo descoberto representa mais uma
+                pequena lembrança do quanto você é especial
+                para mim.
+
+            </p>
+
+        </section>
+
+        <!-- ======================================================
+             AÇÕES
+        ======================================================= -->
+
+        <section class="actions">
+
+            <button id="copyReason">
+
+                📋 Copiar motivo
+
+            </button>
+
+            <button id="favoriteReason">
+
+                ⭐ Favoritar
+
+            </button>
+
+            <button id="showFavorites">
+
+                ❤️ Favoritos
+
+            </button>
+
+        </section>
+
+                <!-- ======================================================
+             MODAL FAVORITOS
+        ======================================================= -->
+
+        <div
+            id="favoritesModal"
+            class="modal">
+
+            <div class="modal-content glass">
+
+                <button
+                    id="closeFavorites"
+                    class="close">
+
+                    ✕
+
+                </button>
+
+                <h2>
+
+                    ⭐ Meus Motivos Favoritos
+
+                </h2>
+
+                <p>
+
+                    Os motivos que você marcou como favoritos
+                    aparecerão aqui.
+
+                </p>
+
+                <div id="favoritesList">
+
+                    <div class="empty-state">
+
+                        ❤️
+
+                        <span>
+
+                            Você ainda não favoritou
+                            nenhum motivo.
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ======================================================
+             MODAL ESPECIAL
+        ======================================================= -->
+
+        <div
+            id="specialModal"
+            class="modal">
+
+            <div class="modal-content special glass">
+
+                <div class="special-heart">
+
+                    💖
+
+                </div>
+
+                <h2>
+
+                    Você encontrou
+                    um motivo especial!
+
+                </h2>
+
+                <p id="specialMessage">
+
+                    Alguns motivos são tão importantes
+                    que merecem um destaque especial.
+
+                </p>
+
+                <button id="closeSpecial">
+
+                    Continuar ❤️
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ======================================================
+             FOOTER
+        ======================================================= -->
+
+        <footer>
+
+            <div class="footer-heart">
+
+                ❤️
+
+            </div>
+
+            <p>
+
+                "Talvez mil motivos ainda não sejam suficientes
+                para explicar o tamanho do amor que sinto por você."
+
+            </p>
+
+            <span>
+
+                Feito com todo o carinho por James
+                para Raissa.
+
+            </span>
+
+        </footer>
+
+    </main>
+
+    <!-- ==========================================================
+         SCRIPTS
+    =========================================================== -->
+
+    <script src="motivos.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
